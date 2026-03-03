@@ -17,9 +17,6 @@ public class Ex8 {
         int terceiroL = scan.nextInt();
 
 
-        if (primeiroL = segundoL = terceiroL) {
-
-        }
 
     }
 }
