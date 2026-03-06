@@ -2,6 +2,8 @@
 import java.util.Scanner;
 public class Ex3 {
     static void main() {
+        System.out.println("=================Conversor de Moedas=================");
+
         Scanner scan = new Scanner(System.in);
 
         System.out.print("Digite o valor em reais para depositar:");
@@ -17,15 +19,15 @@ public class Ex3 {
         switch (moedaDD.toLowerCase().trim()) {
             case "euro":
                 double euroReal = deposito * 0.17;
-                System.out.println("O seu dinheiro em real " + deposito + " foi convertido para " + euroReal + " em Euros");
+                System.out.println("O seu dinheiro em real " + deposito + " foi convertido para aproximadamente " + euroReal + " em Euros");
                 break;
             case "dolar":
                 double dolarReal = deposito * 0.19;
-                System.out.println("O seu dinheiro em real " + deposito + " foi convertido para " + dolarReal + " em Dolars");
+                System.out.println("O seu dinheiro em real " + deposito + " foi convertido para aproximadamente " + dolarReal + " em Dolars");
                 break;
             case "libra":
                 double libraReal = deposito * 0.14;
-                System.out.println("O seu dinheiro em real " + deposito + " foi convertido para " + libraReal + " em Libras");
+                System.out.println("O seu dinheiro em real " + deposito + " foi convertido para aproximadamente " + libraReal + " em Libras");
                 break;
             default:
                 System.out.println("Moeda inválida ou não suportada.");

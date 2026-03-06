@@ -2,6 +2,8 @@
 import java.util.Scanner;
 public class Ex1 {
     static void main() {
+        System.out.println("=================Cadastro de Usuário=================");
+
         Scanner scan = new Scanner(System.in);
 
         System.out.print("Digite o seu nome completo:");
@@ -30,7 +32,6 @@ public class Ex1 {
             System.out.println("Seu nome não é maior que o de seus pais.");
         }
 
-        scan.close();
     }
 
 

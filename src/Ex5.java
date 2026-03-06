@@ -3,6 +3,8 @@ import java.util.Scanner;
 
 public class Ex5 {
     static void main() {
+        System.out.println("=================Calc. de Descontos Progressivos=================");
+
         Scanner scan = new Scanner(System.in);
 
         System.out.println("Digite o valor da sua compra: ");

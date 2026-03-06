@@ -3,9 +3,11 @@ import java.util.Scanner;
 
 public class Ex6 {
     static void main() {
+        System.out.println("=================Verificar Ano Bissexto=================");
+
         Scanner scan = new Scanner(System.in);
 
-        System.out.println("Digite o dia do seu nascimento: ");
+        System.out.println("Digite o ano do seu nascimento: ");
         int anoAtual = scan.nextInt();
 
         int anoBi = (anoAtual % 4);

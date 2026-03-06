@@ -2,19 +2,21 @@
 import java.util.Scanner;
 public class Ex2 {
     static void main() {
+        System.out.println("=================Calc. de Média de Notas=================");
+
         Scanner scan = new Scanner(System.in);
 
-        System.out.print("Digite a sua 1º bimestral:");
-        float nota = scan.nextFloat();
+        System.out.print("Digite a sua 1º nota bimestral:");
+        double nota = scan.nextDouble();
 
-        System.out.print("Digite a sua 2º bimestral:");
-        float nota2 = scan.nextFloat();
+        System.out.print("Digite a sua 2º nota bimestral:");
+        double nota2 = scan.nextDouble();
 
-        System.out.print("Digite a sua 3º bimestral:");
-        float nota3 = scan.nextFloat();
+        System.out.print("Digite a sua 3º nota bimestral:");
+        double nota3 = scan.nextDouble();
 
-        System.out.print("Digite a sua 4º bimestral:");
-        float nota4 = scan.nextFloat();
+        System.out.print("Digite a sua 4º nota bimestral:");
+        double nota4 = scan.nextDouble();
 
         double media = (nota + nota2 + nota3 + nota4) / 4;
 
